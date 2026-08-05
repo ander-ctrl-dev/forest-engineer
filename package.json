@@ -1,0 +1,22 @@
+{
+  "name": "forest-engineer",
+  "displayName": "Forest Engineer",
+  "description": "A cozy VS Code theme inspired by the Pacific Northwest forest.",
+  "version": "1.0.0",
+  "publisher": "ali",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Forest Engineer",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Forest Engineer-color-theme.json"
+      }
+    ]
+  }
+}
